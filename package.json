@@ -1,0 +1,15 @@
+{
+  "name": "google-oauth-fullstack-app",
+  "version": "1.0.0",
+  "description": "A full-stack app with Google OAuth 2.0 implementation",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm start",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}
